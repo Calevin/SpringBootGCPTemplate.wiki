@@ -18,4 +18,13 @@ Click create...
 ### 3. Config file for Cloud Build
 (Repository must contain either a Dockerfile or a cloudbuild.yaml)
 
-
+/cloudbuild.yaml
+```yaml
+steps:
+  - name: maven:3-jdk-11
+    entrypoint: mvn
+    args: ["test"]
+  - name: maven:3-jdk-11
+    entrypoint: mvn
+    args: ["package", "-Dmaven.test.skip=true","appengine:deploy"]
+```
