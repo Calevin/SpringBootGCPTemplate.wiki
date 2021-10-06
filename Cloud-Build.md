@@ -37,6 +37,22 @@ Grant the App Engine Admin role and Service Account User to the Cloud Build serv
 
 NOTE: appengine.googleapis.com API enable required
 
+[SOURCE](https://cloud.google.com/source-repositories/docs/quickstart-triggering-builds-with-source-repositories#grant_gae_name_access_to_the_builder_name_service_account)
+
+### troubleshoot
+Error: 
+```
+Step #1: [INFO] GCLOUD: File upload done.
+Step #1: [INFO] GCLOUD: ERROR: (gcloud.app.deploy) PERMISSION_DENIED: You do not have permission to act as 'spring-boot-gcp-template@appspot.gserviceaccount.com'
+Step #1: [INFO] GCLOUD: - '@type': type.googleapis.com/google.rpc.ResourceInfo
+Step #1: [INFO] GCLOUD:   description: You do not have permission to act as this service account.
+Step #1: [INFO] GCLOUD:   resourceName: spring-boot-gcp-template@appspot.gserviceaccount.com
+Step #1: [INFO] GCLOUD:   resourceType: serviceAccount
+```
+
+Solution: Add role *Service Account User* to Account xxx@cloudbuild.gserviceaccount.com
+
+
 ### Links
 
 https://cloud.google.com/build/docs/building/build-java
