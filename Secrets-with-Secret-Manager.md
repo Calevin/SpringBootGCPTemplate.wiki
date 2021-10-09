@@ -16,3 +16,16 @@ gcloud secrets list
 ```
 echo HOlA MUNDO SECRET | gcloud secrets create greeting --data-file=- --replication-policy=automatic
 ```
+This command uses STDIN to provide the value to the command line. However, you can also simply put the secret value in a file, an specify the filename for the --data-file argument.
+
+# 4. Add the Spring Cloud GCP starter dependency
+```XML
+    <dependency>
+      <groupId>com.google.cloud</groupId>
+      <artifactId>spring-cloud-gcp-starter-secretmanager</artifactId>
+    </dependency>
+```
+
+### Link
+
+https://codelabs.developers.google.com/codelabs/cloud-spring-cloud-gcp-secret-manager
