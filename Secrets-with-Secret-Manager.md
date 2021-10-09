@@ -5,3 +5,14 @@ command
 ```
 gcloud services enable secretmanager.googleapis.com
 ```
+
+# 2. List Secrets
+And test permission
+```
+gcloud secrets list
+```
+
+# 3. Create a secret
+```
+echo HOlA MUNDO SECRET | gcloud secrets create greeting --data-file=- --replication-policy=automatic
+```
