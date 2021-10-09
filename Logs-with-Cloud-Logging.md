@@ -14,3 +14,16 @@ Using the Logback appender and Cloud Logging with the SLF4J logging facade. (def
 </dependency>
 ```
 
+# 3. Use @Slf4j (Lombok)
+Causes lombok to generate a logger field.
+```java
+@Slf4j
+public class ClaseExample {
+	public void methodExample() {
+		log.trace(" TRACE Message");
+		log.debug(" DEBUG Message");
+		log.info(" INFO Message");
+		log.warn(" WARN Message");
+		log.error(" ERROR Message");
+	}
+```
