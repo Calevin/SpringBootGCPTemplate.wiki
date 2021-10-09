@@ -54,3 +54,15 @@ public class ClaseExample {
     </root>
 </configuration>
 ```
+
+# 5. Query logs example
+ Filter request GET
+```
+resource.type="gae_app"
+protoPayload.method: GET
+```
+ Filter severity ERROR
+```
+resource.type="gae_app"
+severity=ERROR
+```
