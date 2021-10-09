@@ -42,6 +42,20 @@ and
   String greeting;
 ```
 
+### 6. Using different Spring Boot application profiles
+ Create a another secret, example greeting-prod
+```
+echo HOlA MUNDO SECRET | gcloud secrets create greeting-prod --data-file=- --replication-policy=automatic
+```
+Create an application-prod.properties file (src/main/resources/application-prod.properties)
+```
+greeting=${sm://greeting-prod}
+```
+Run with prod profile
+```
+mvnw -DskipTests spring-boot:run -Dspring-boot.run.profiles=prod
+```
+
 ### Link
 
 https://codelabs.developers.google.com/codelabs/cloud-spring-cloud-gcp-secret-manager
